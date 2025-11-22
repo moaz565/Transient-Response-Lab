@@ -1,0 +1,5 @@
+{
+  "name": "Transient Response Lab",
+  "description": "An interactive simulation of RC and RL circuit transient responses, visualizing voltage and current changes over time.",
+  "requestFramePermissions": []
+}
